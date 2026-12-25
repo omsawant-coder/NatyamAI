@@ -1,0 +1,63 @@
+# Flutter/Dart
+**/build/
+**/.gradle/
+**/.cxx/
+**/Pods/
+**/.symlinks/
+.pub-cache/
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+*.iml
+**/local.properties
+**/firebase_options.dart
+**/google-services.json
+**/GoogleService-Info.plist
+
+# Python
+**/__pycache__/
+*.py[cod]
+**/venv/
+**/venv*/
+**/.venv/
+.pytest_cache/
+.mypy_cache/
+*.log
+natyam_backend/Universal_RealTime_Output/
+natyam_backend/debug_crops/
+
+# Node.js
+**/node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+**/.env
+**/.env.*
+**/firebase-credentials*.json
+**/firebase_credentials*.json
+**/*serviceAccountKey*.json
+**/*service-account*.json
+**/*credentials*.json
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.claude/settings.local.json
+.github/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.tmp

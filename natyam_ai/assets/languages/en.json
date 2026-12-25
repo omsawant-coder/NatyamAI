@@ -1,0 +1,148 @@
+{
+  "app_title": "Bharatanatyam Mudras",
+  "search_hint": "Search mudras...",
+  "no_mudras_found": "No mudras found",
+  "meaning": "Meaning",
+  "description": "Description",
+  "practice_button": "Practice {mudra} Mudra",
+  "practice_started": "Starting practice for {mudra}",
+  "language": "Language",
+  "select_language": "Select Language",
+  "mudras": [
+    {
+      "name": "Pathaka",
+      "meaning": "This mudra represents blessing, refusal, sky, and stopping an action.",
+      "description": "Pathaka is performed with all fingers stretched tightly together and the thumb slightly bent, creating a flat palm. This gesture is used widely to show a flag, forest, or stillness. It can express denial or stopping someone from moving ahead. In devotional contexts, it symbolizes blessings and divine protection. Pathaka is foundational in Bharatanatyam and appears in many everyday and spiritual narrative expressions."
+    },
+    {
+      "name": "Tripathaka",
+      "meaning": "This mudra symbolizes flames, a crown, a tree, or divine actions.",
+      "description": "Tripathaka is formed by bending the ring finger while the other fingers remain extended. It shows royal elements like a crown, and also dynamic forces such as wind and fire. Dancers use it to illustrate movement in nature like leaves, branches, or lightning. It is associated with Indra, the king of gods, showing authority and power. The mudra often emphasizes importance, leadership, and heavenly presence in storytelling."
+    },
+    {
+      "name": "Ardhapathaka",
+      "meaning": "This mudra symbolizes incomplete objects, riverbanks, and smaller forms.",
+      "description": "Ardhapathaka is made by bending the little finger while keeping other fingers extended like Pathaka. It expresses things that are half or partially shown, like half a flag or a small knife. It can depict leaves, boards, or edges of land near water. The gesture brings clarity when differentiating between full and partial elements in a scene. It allows dancers to narrate details with precision in descriptive contexts."
+    },
+    {
+      "name": "Mayura",
+      "meaning": "This mudra represents a peacock, beauty, and delicate actions.",
+      "description": "Mayura is formed by joining the tip of the ring finger to the thumb while other fingers are kept extended. It shows the beak of a peacock and symbolizes elegance and charm. It is used while describing graceful motions like applying bindis, holding flowers, or showing fragrant objects. The mudra enhances feminine beauty and devotion in dance. It also depicts Saraswati and knowledge in spiritual performances."
+    },
+    {
+      "name": "Kartarimukha",
+      "meaning": "This mudra represents separation, cutting, jealousy, and corner of the eye.",
+      "description": "Kartarimukha is created by separating the index and middle fingers like scissors. It symbolizes breaking apart paths or relationships. The gesture depicts sharp objects, struggles, and dramatic emotions like jealousy or conflict. It can also show fierce natural elements like lightning. In storytelling, it brings intensity and clear emotional contrasts to the scene."
+    },
+    {
+      "name": "Ardhachandran",
+      "meaning": "This mudra represents the crescent moon, respect, and offering.",
+      "description": "Ardhachandra is formed by extending the thumb outward while other fingers remain together. It symbolizes the half-moon and divine beauty. The mudra helps express offering something forward or showing directions. It connects spiritual devotion and gentle respect in expressions. It also enhances grace when describing rounded shapes or heavenly elements."
+    },
+    {
+      "name": "Aralam",
+      "meaning": "This mudra represents a spout or sharp narrow actions like drinking.",
+      "description": "Aralam bends the index finger inward slightly while others remain extended. It is commonly used to show pouring liquids or sipping drinks. The gesture can symbolize delicate situations, worry, or sadness. It helps express emotions with soft transitions. In dance, it supports scenes involving vessels, ritual offerings, and movements of water."
+    },
+    {
+      "name": "Shukatundam",
+      "meaning": "This mudra represents a parrot's beak, shooting arrows, or delicate interaction.",
+      "description": "Shukatunda is formed with the thumb joining the middle finger while others curve outward. It symbolizes romance, playful mischief, and small birds. Dancers use it when portraying heroes aiming arrows or lovers exchanging secret messages. The mudra adds light charm and subtle emotional gestures. It enriches storytelling through fine, gentle actions."
+    },
+    {
+      "name": "Mushti",
+      "meaning": "This mudra represents strength, passion, and holding weapons.",
+      "description": "Mushti is made by closing the fingers into a tight fist. It expresses intense emotions like anger, determination, and boldness. It also shows grasping objects like maces or ropes in battle scenes. The mudra adds power and stability to the dancer's stance. It often appears in heroic roles and dramatic conflicts."
+    },
+    {
+      "name": "Sikharam",
+      "meaning": "This mudra represents a bow, pillar, or strong heroic emotion.",
+      "description": "Sikhara is formed by raising the thumb upward on a closed fist. It expresses courage, calling someone, or holding weapons like a bow. Dancers use it in dynamic storytelling with divine and warrior characters. It symbolizes stability and devotion to duty. The mudra also appears when portraying drinking water or blowing conch shells."
+    },
+    {
+      "name": "Kapittha",
+      "meaning": "This mudra represents grasping a lotus, worship, and divine strength.",
+      "description": "Kapittha is performed by placing the index finger on the thumb while other fingers remain in a fist. It depicts goddess Lakshmi holding a lotus and Parvati offering blessings. The gesture shows milking cows and sacred rituals. It adds devotional grace and feminine elegance to scenes. It strengthens narratives linked to prosperity and spiritual energy."
+    },
+    {
+      "name": "Katakamukha",
+      "meaning": "This variation represents holding delicate flowers or ornaments.",
+      "description": "Katakamukha is used for gentle actions like plucking flowers, lifting a garland, or tiny decorations. It enhances feminine expressions and soft emotional transitions. The mudra appears in romantic scenes where gestures convey affection and admiration. It symbolizes beauty in nature and fine craftsmanship. Its refined motion maintains elegance in classical storytelling."
+    },
+    {
+      "name": "Suchi",
+      "meaning": "This mudra represents the number one and pointing to objects.",
+      "description": "Suchi is formed by keeping the index finger straight and other fingers folded. It indicates exact objects, stars, directions, or sharpness. The mudra can express urgency or a specific choice made by a character. It guides the audience's attention clearly to important details. Its precision is useful in both narrative and dramatic expressions."
+    },
+    {
+      "name": "Chandrakala",
+      "meaning": "This mudra represents the crescent moon and beauty.",
+      "description": "Chandrakala is made by extending the little finger outward with the thumb forming a curve. It depicts moonlight, feminine grace, and divine charm. The gesture enhances romantic and devotional scenes. It also helps in describing round objects or sacred symbols on gods. The mudra conveys calmness and gentle admiration."
+    },
+    {
+      "name": "Padmakosha",
+      "meaning": "This mudra represents a lotus, fruit, or round objects.",
+      "description": "Padmakosha forms a rounded flower-like shape with all fingers curved together. It symbolizes abundance, offerings, and divine purity. The gesture shows fruits, bowls, and blossoming nature. It supports themes of prosperity and sacred growth. The mudra adds softness and beauty to expressive sequences."
+    },
+    {
+      "name": "Sarpasirsha",
+      "meaning": "This mudra represents a snake's hood and flowing grace.",
+      "description": "Sarpashirsha is performed with slightly curved fingers resembling a serpent's raised head. It shows oils, creams, and smooth spreading actions. The mudra can present river water, rituals, and sensuality. It connects earthly beauty with sacred power. It is commonly seen in depictions of serpents protecting divine idols."
+    },
+    {
+      "name": "Mrigasirsha",
+      "meaning": "This mudra represents the face of a deer, softness, and affection.",
+      "description": "Mrigashirsha uses curved fingers spread comfortably to show gentle behavior. It portrays animals, tender offerings, and love-filled interactions. The gesture enhances stories about youth, nature, and devotion. Dancers use it while showing offering items respectfully. The mudra brings innocence and playful emotions into classical expressions."
+    },
+    {
+      "name": "Simhamukham",
+      "meaning": "This mudra represents the lion's mouth, fierce power, and intensity.",
+      "description": "Simhamukha is formed by bending fingers to show the open mouth of a lion. It expresses roaring, anger, and divine strength in gods like Narasimha. The mudra depicts magical forces, fire breath, and protective energy. It establishes dominance and courage on stage. It amplifies dramatic conflicts and heroic moments strongly."
+    },
+    {
+      "name": "Kangulam",
+      "meaning": "This mudra represents holding small sacred items like a betel nut.",
+      "description": "Kangula keeps the tips of the fingers near the thumb to show a tiny fruit being held. It is used to portray delicate offerings, devotion, and auspicious traditions. The gesture enhances feminine grace. It supports temple rituals and festive storytelling. The mudra brings sincerity and elegance into characterization."
+    },
+    {
+      "name": "Alapadmam",
+      "meaning": "This mudra represents a fully blossomed lotus, openness, and radiance.",
+      "description": "Alapadma spreads the fingers beautifully to show the grandeur of blooming flowers. It symbolizes joy, beauty, and divine presence. The gesture shows the wholeness of nature and cosmic expansion. It highlights bright expressions in celebration or admiration scenes. The mudra enhances the aesthetic of feminine portrayal and celestial charm."
+    },
+    {
+      "name": "Mukulam",
+      "meaning": "This mudra represents a lotus bud, beginnings, and hidden beauty.",
+      "description": "Mukula closes the fingers together gently like a bud about to bloom. It shows small round objects, early stages of growth, and devotion starting to unfold. The mudra expresses purity and inner strength. It transitions expressions from secrecy to revelation. It holds symbolic meaning of potential and blossoming grace."
+    },
+    {
+      "name": "Chaturam",
+      "meaning": "This mudra represents intelligence, cleverness, and wit.",
+      "description": "Chatura bends fingers sharply to show sharp thinking and mischief. It supports characters who are playful, smart, or cunning. The gesture enhances humor and dramatic twists. It highlights personality-driven performances. The mudra is useful in narratives involving deception or trickery."
+    },
+    {
+      "name": "Bramaram",
+      "meaning": "This mudra represents a bee, love, and nature's playful energy.",
+      "description": "Bhramara curves fingers to show a flying bee. It helps describe buzzing movement, love stories, and devotion to Krishna. The mudra connects humans to nature through small but charming details. It adds light-heartedness and flirtation to scenes. Its soft motion enhances rhythmic and poetic expressions in dance."
+    },
+    {
+      "name": "Hamsasyam",
+      "meaning": "This mudra represents a swan's delicate beak and fine actions.",
+      "description": "Hamsasya holds the thumb and index finger near each other delicately. It shows holding small foods, applying kajal, or grabbing subtle objects. The gesture symbolizes purity and smooth movement like a swan. It enhances gentle emotions and rituals. The mudra adds detail to refined character portrayals."
+    },
+    {
+      "name": "Hamsapaksham",
+      "meaning": "This mudra represents the wings of a swan and graceful motion.",
+      "description": "Hamsapaksha spreads fingers elegantly imitating flapping feathers. It expresses flight, elegance in dance, and the soft flow of water. The gesture shows natural beauty and spiritual freedom. It enriches scenes involving travel or transformation. The mudra adds serenity and refined rhythm to performance."
+    },
+    {
+      "name": "Tamarachudam",
+      "meaning": "This mudra represents the crest of a rooster and alertness.",
+      "description": "Tamarachuda shapes fingers to show bold and upright decoration. It symbolizes morning energy, confidence, and unique appearance. The gesture is used to highlight characters with sharp personality. It connects nature's sound of dawn to theatrical performance. The mudra helps express courage and readiness."
+    },
+    {
+      "name": "Trishulam",
+      "meaning": "This mudra represents Lord Shiva's trident and divine protection.",
+      "description": "Trishula forms three prongs symbolizing destruction, creation, and preservation. It embodies spiritual power and the force to remove negativity. The gesture is used in divine and battle scenes. It expresses deep worship and universal balance. The mudra strengthens the sacred atmosphere in classical storytelling."
+    }
+  ]
+}

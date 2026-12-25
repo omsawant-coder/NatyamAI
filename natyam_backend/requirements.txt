@@ -1,0 +1,22 @@
+# FastAPI and server dependencies
+fastapi>=0.104.0
+uvicorn>=0.24.0
+python-multipart>=0.0.6
+
+# Core dependencies for Hand Gesture Recognition with YOLO
+ultralytics>=8.0.0
+opencv-contrib-python>=4.8.0
+cvzone>=1.6.1
+mediapipe>=0.10.0
+matplotlib>=3.7.0
+numpy>=1.24.0,<2.0.0
+
+# Additional dependencies that may be required
+Pillow>=10.0.0
+scipy>=1.11.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Firebase
+firebase-admin>=6.0.0,<7.0.0
+protobuf>=4.25.3,<5

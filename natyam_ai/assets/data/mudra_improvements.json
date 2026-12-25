@@ -1,0 +1,524 @@
+[
+  {
+    "mudra": "Pataka",
+    "60_80": [
+      "Fingers not fully straight or joined",
+      "Thumb position slightly incorrect",
+      "Hand slightly tilted or light uneven"
+    ],
+    "40_60": [
+      "Big gaps between fingers or bent fingers",
+      "Thumb not bent inwards",
+      "Hand partially out of frame or blurred"
+    ],
+    "below_40": [
+      "Mudra shape very different from Pataka",
+      "Fingers hidden or hand at extreme angle",
+      "Very poor lighting or confusing background"
+    ]
+  },
+  {
+    "mudra": "Tripathaka",
+    "60_80": [
+      "Ring finger slightly bent or not aligned",
+      "Thumb angle slightly incorrect",
+      "Palm slightly tilted or uneven lighting"
+    ],
+    "40_60": [
+      "Ring finger too separate or bent too much",
+      "Thumb too visible or sticking straight",
+      "Blurred areas or hand partly outside frame"
+    ],
+    "below_40": [
+      "Mudra looks closer to Pataka or other gesture",
+      "Ring finger hidden or incorrect bend",
+      "Very poor light or hand rotated too much"
+    ]
+  },
+  {
+    "mudra": "Ardhapathaka",
+    "60_80": [
+      "Little finger or thumb slight position mismatch",
+      "Two fingers not aligned properly",
+      "Palm angle slightly away from camera"
+    ],
+    "40_60": [
+      "Thumb not clearly in its required position",
+      "Fingers too spread or bent unevenly",
+      "Hand blur or fingers partially hidden"
+    ],
+    "below_40": [
+      "Mudra shape closer to some other gesture",
+      "Little finger or thumb completely misplaced",
+      "Very dark light or confusing background"
+    ]
+  },
+  {
+    "mudra": "Mayura",
+    "60_80": [
+      "Ring and thumb touch not clearly visible",
+      "Other fingers not fully stretched",
+      "Hand slightly tilted away from camera"
+    ],
+    "40_60": [
+      "Beak-like shape of fingers not clear",
+      "Gap between thumb and ring finger too large",
+      "Hand partially out of frame or slightly blurred"
+    ],
+    "below_40": [
+      "Hand shape looks like general closed-hand mudra",
+      "Key fingers for Mayura are hidden or unclear",
+      "Very poor light or strong shadows on fingers"
+    ]
+  },
+  {
+    "mudra": "Katrimukha",
+    "60_80": [
+      "Finger separation for scissor shape not sharp",
+      "One finger slightly bent more than needed",
+      "Palm not directly facing the camera"
+    ],
+    "40_60": [
+      "Scissor-like finger pattern not clearly formed",
+      "Fingers crossing or overlapping strangely",
+      "Motion blur or partial crop of fingertips"
+    ],
+    "below_40": [
+      "Overall shape looks closer to some other mudra",
+      "Key separated fingers are hidden or merged",
+      "Very dark, noisy, or busy background"
+    ]
+  },
+  {
+    "mudra": "Ardhachandran",
+    "60_80": [
+      "Thumb position slightly off from crescent shape",
+      "Fingers not evenly aligned",
+      "Hand angle slightly rotated from ideal pose"
+    ],
+    "40_60": [
+      "Crescent outline of thumb and fingers not clear",
+      "Fingers bent or spaced unevenly",
+      "Hand blur or partly outside the image"
+    ],
+    "below_40": [
+      "Shape not resembling half-moon structure",
+      "Thumb or side curve not visible at all",
+      "Severe lighting issues or heavy shadows"
+    ]
+  },
+  {
+    "mudra": "Aralam",
+    "60_80": [
+      "Bent index finger curve not very clear",
+      "Other fingers slightly misaligned",
+      "Palm not fully visible to the camera"
+    ],
+    "40_60": [
+      "Index finger bend angle incorrect or unclear",
+      "Other fingers too straight or too bent",
+      "Hand partially cropped or blurred"
+    ],
+    "below_40": [
+      "Hand shape closer to some generic pointing mudra",
+      "Key bent finger hidden behind other fingers",
+      "Very poor lighting or strong backlight"
+    ]
+  },
+  {
+    "mudra": "Shukatundam",
+    "60_80": [
+      "Beak-like finger bend not very sharp",
+      "Thumb contact with fingers slightly unclear",
+      "Palm angle not optimal for camera"
+    ],
+    "40_60": [
+      "Fingers do not form a clear parrot-beak shape",
+      "Thumb and fingers far apart or misaligned",
+      "Image blur or part of hand missing"
+    ],
+    "below_40": [
+      "Shape looks like other bent-finger mudras",
+      "Key bent fingers hidden or overlapped",
+      "Harsh shadows or very low brightness"
+    ]
+  },
+  {
+    "mudra": "Mushti",
+    "60_80": [
+      "Fist not fully closed or slightly loose",
+      "Thumb placement not clearly visible",
+      "Hand slightly angled away from camera"
+    ],
+    "40_60": [
+      "Fingers not tightly curled into a fist",
+      "Thumb not resting properly over fingers",
+      "Hand blur or wrist partly out of frame"
+    ],
+    "below_40": [
+      "Hand does not resemble a closed fist",
+      "Knuckle area hidden or very unclear",
+      "Very dark, overexposed, or noisy image"
+    ]
+  },
+  {
+    "mudra": "Sikharam",
+    "60_80": [
+      "Thumb-up position slightly tilted or off",
+      "Fingers inside fist not clearly visible",
+      "Palm side not fully facing camera"
+    ],
+    "40_60": [
+      "Fist shape not clear or loose",
+      "Thumb angle too flat or bent sideways",
+      "Partial crop of thumb tip or knuckles"
+    ],
+    "below_40": [
+      "Hand shape not like a fist with raised thumb",
+      "Thumb hidden or merged with background",
+      "Strong lighting issues or heavy blur"
+    ]
+  },
+  {
+    "mudra": "Kapith",
+    "60_80": [
+      "Finger curl not tight around thumb",
+      "Hand closure slightly loose",
+      "Palm angle not ideal toward camera"
+    ],
+    "40_60": [
+      "Grip-like shape unclear or poorly formed",
+      "Thumb and fingers not interacting correctly",
+      "Wrist or lower hand portion cut off"
+    ],
+    "below_40": [
+      "Hand looks more like Mushti or other closed mudra",
+      "Key curled fingers completely hidden",
+      "Very poor light or cluttered background"
+    ]
+  },
+  {
+    "mudra": "Katakamukha_1",
+    "60_80": [
+      "Three-finger ring formation slightly unclear",
+      "Other fingers not neatly positioned",
+      "Hand mildly tilted away from camera"
+    ],
+    "40_60": [
+      "Ring-like joining of fingers not visible",
+      "Finger tips too far apart or overlapping oddly",
+      "Part of the hand out of frame or blurred"
+    ],
+    "below_40": [
+      "Shape resembles some generic pinch gesture",
+      "Important fingers hidden by angle or shadow",
+      "Very low contrast between hand and background"
+    ]
+  },
+  {
+    "mudra": "Katakamukha_2",
+    "60_80": [
+      "Finger grouping not very crisp",
+      "Thumb contact point slightly off",
+      "Palm not fully facing camera"
+    ],
+    "40_60": [
+      "Specific three-finger arrangement unclear",
+      "Fingers either too spread or squeezed tightly",
+      "Image blur or partial cropping of fingertips"
+    ],
+    "below_40": [
+      "Overall hand pose looks like another mudra",
+      "Key grouped fingers hidden or merged",
+      "Harsh lighting or very dark shadows"
+    ]
+  },
+  {
+    "mudra": "Katakamukha_3",
+    "60_80": [
+      "Curved finger shape not strongly defined",
+      "Thumb-finger joining slightly unclear",
+      "Slight hand tilt affecting visibility"
+    ],
+    "40_60": [
+      "Core Katakamukha finger structure not visible",
+      "Fingers not forming the correct curve",
+      "Hand blur or cut-off around finger tips"
+    ],
+    "below_40": [
+      "Pose appears like random pinch or grasp",
+      "Essential finger pattern fully hidden",
+      "Very bad lighting or noisy background"
+    ]
+  },
+  {
+    "mudra": "Suchi",
+    "60_80": [
+      "Index finger not fully straight or centered",
+      "Other fingers not tightly folded",
+      "Palm angle slightly rotated"
+    ],
+    "40_60": [
+      "Index finger bend angle not clear",
+      "Other fingers partly visible instead of closed",
+      "Hand partially out of frame or slightly blurred"
+    ],
+    "below_40": [
+      "Hand does not read as a pointing index pose",
+      "Index finger hidden, merged, or cut off",
+      "Strong shadows or very low brightness"
+    ]
+  },
+  {
+    "mudra": "Chandrakala",
+    "60_80": [
+      "Crescent shape between fingers not strong",
+      "Thumb or index alignment slightly off",
+      "Hand rotated slightly away from camera"
+    ],
+    "40_60": [
+      "Curved outline for moon shape unclear",
+      "Fingers too straight or too bent",
+      "Blur on fingers or partial cropping"
+    ],
+    "below_40": [
+      "Pose not resembling a crescent form",
+      "Key curved fingers hidden or overlapping",
+      "Very poor light or busy background"
+    ]
+  },
+  {
+    "mudra": "Padmakosha",
+    "60_80": [
+      "Cupped shape of palm not fully clear",
+      "Finger spacing slightly uneven",
+      "Hand angle not centered toward camera"
+    ],
+    "40_60": [
+      "Flower-bud like round shape not formed",
+      "Fingers too spread or too flat",
+      "Hand partly out of frame or slightly blurred"
+    ],
+    "below_40": [
+      "Hand looks like normal open palm or fist",
+      "Curve of fingers and palm not visible at all",
+      "Very dark or washed-out lighting"
+    ]
+  },
+  {
+    "mudra": "Sarpasirsha",
+    "60_80": [
+      "Snake-head curve of fingers not very sharp",
+      "Thumb alignment slightly off",
+      "Palm slightly tilted, reducing clarity"
+    ],
+    "40_60": [
+      "Bent finger cluster not clearly forming snake head",
+      "Fingers either too straight or curled wrongly",
+      "Blurry or partially cropped top of hand"
+    ],
+    "below_40": [
+      "Shape looks like general bent-hand mudra",
+      "Key curved fingers mostly hidden or merged",
+      "Heavy shadows or low contrast on hand"
+    ]
+  },
+  {
+    "mudra": "Mrigasirsha",
+    "60_80": [
+      "Finger spread pattern slightly inaccurate",
+      "Thumb or little finger not in correct angle",
+      "Hand rotated a bit away from ideal view"
+    ],
+    "40_60": [
+      "Deer-head like outline not clearly visible",
+      "Fingers unevenly bent or spaced",
+      "Camera too far or slight hand blur"
+    ],
+    "below_40": [
+      "Overall shape does not resemble Mrigasirsha",
+      "Important fingers hidden or overlapping heavily",
+      "Very poor light or distracting background"
+    ]
+  },
+  {
+    "mudra": "Simhamukham",
+    "60_80": [
+      "Lion-face finger arrangement slightly unclear",
+      "Thumb or central fingers not strongly defined",
+      "Palm not fully facing camera"
+    ],
+    "40_60": [
+      "Characteristic claw-like shape not formed",
+      "Fingers curled or spaced incorrectly",
+      "Hand blurred or partially outside frame"
+    ],
+    "below_40": [
+      "Pose appears like random claw or fist",
+      "Key finger positions hidden behind others",
+      "Extreme lighting issues or noise"
+    ]
+  },
+  {
+    "mudra": "Kangulam",
+    "60_80": [
+      "Extended finger not clearly separated",
+      "Other fingers slightly misaligned",
+      "Hand angle not ideal for recognition"
+    ],
+    "40_60": [
+      "Single prominent finger not obviously highlighted",
+      "Other fingers too spread or covering it",
+      "Some hand parts blurred or cropped"
+    ],
+    "below_40": [
+      "Shape resembles basic pointing or open palm",
+      "Feature finger almost completely hidden",
+      "Very low light or strong background clutter"
+    ]
+  },
+  {
+    "mudra": "Alapadmam",
+    "60_80": [
+      "Finger spread not fully open like a flower",
+      "Palm cupping not very clear",
+      "Hand slightly tilted away from camera"
+    ],
+    "40_60": [
+      "Lotus-like open palm shape not visible",
+      "Fingers too close together or bent oddly",
+      "Blurred finger edges or partial cropping"
+    ],
+    "below_40": [
+      "Hand looks like normal open or flat palm",
+      "Finger fan shape mostly hidden or merged",
+      "Very dark, overexposed, or noisy image"
+    ]
+  },
+  {
+    "mudra": "Mukulam",
+    "60_80": [
+      "Fingers not tightly grouped into a bud",
+      "Thumb contact with fingers slightly unclear",
+      "Palm angle not centered toward camera"
+    ],
+    "40_60": [
+      "Bud-like closed shape not clearly formed",
+      "Gaps between fingers too wide",
+      "Hand blur or tip of fingers cut off"
+    ],
+    "below_40": [
+      "Pose appears like a loose fist or random cluster",
+      "Key bud shape completely missing or hidden",
+      "Very poor lighting or strong shadows"
+    ]
+  },
+  {
+    "mudra": "Chaturam",
+    "60_80": [
+      "Specific arrangement of fingers slightly off",
+      "One or two fingers not at correct bend",
+      "Hand mildly rotated from ideal front view"
+    ],
+    "40_60": [
+      "Structured four-finger pattern not clear",
+      "Fingers uneven in height or spacing",
+      "Image slightly blurred or hand cropped"
+    ],
+    "below_40": [
+      "Shape looks like a generic open or half-open hand",
+      "Important finger bends hidden or unclear",
+      "Low brightness or cluttered background"
+    ]
+  },
+  {
+    "mudra": "Bramaram",
+    "60_80": [
+      "Bee-like finger shape slightly unclear",
+      "Thumb or main finger not in right place",
+      "Palm not fully visible to the camera"
+    ],
+    "40_60": [
+      "Core bee-style structure of fingers not visible",
+      "Fingers either too straight or wrong curl",
+      "Some portion of hand blurred or cropped"
+    ],
+    "below_40": [
+      "Pose more like random curl without pattern",
+      "Key fingers hidden or overlapping too much",
+      "Very poor lighting or heavy grain"
+    ]
+  },
+  {
+    "mudra": "Hamsasyam",
+    "60_80": [
+      "Swan-beak shape not very sharp",
+      "Thumb and finger contact slightly unclear",
+      "Hand angle slightly away from camera"
+    ],
+    "40_60": [
+      "Beak-like tip not clearly formed by fingers",
+      "Fingers either too flat or too curved",
+      "Blurred top of hand or partial cropping"
+    ],
+    "below_40": [
+      "Hand shape does not resemble beak gesture",
+      "Important finger join hidden or merged",
+      "Low light or very distracting background"
+    ]
+  },
+  {
+    "mudra": "Hamsapaksham",
+    "60_80": [
+      "Wing-like spread of fingers not fully clear",
+      "Palm curve slightly incorrect",
+      "Hand not facing camera directly"
+    ],
+    "40_60": [
+      "Swan-wing style fan shape not visible",
+      "Fingers unevenly spread or bent",
+      "Camera too far or slight motion blur"
+    ],
+    "below_40": [
+      "Hand looks like normal open or random spread",
+      "Fan-like finger pattern mostly hidden",
+      "Very poor lighting or heavy background noise"
+    ]
+  },
+  {
+    "mudra": "Tamarachudam",
+    "60_80": [
+      "Characteristic top finger position slightly off",
+      "Other supporting fingers not aligned well",
+      "Palm angle mildly rotated"
+    ],
+    "40_60": [
+      "Crown-like finger outline not clearly seen",
+      "Fingers too close, bent, or misarranged",
+      "Hand partially outside frame or slightly blurred"
+    ],
+    "below_40": [
+      "Overall pose not matching Tamarachudam pattern",
+      "Key raised or crown finger hidden or unclear",
+      "Very dark, overbright, or noisy image"
+    ]
+  },
+  {
+    "mudra": "Trishulam",
+    "60_80": [
+      "Three main fingers not evenly spaced",
+      "Thumb or other fingers slightly misplaced",
+      "Hand not perfectly centered to camera"
+    ],
+    "40_60": [
+      "Trident-like three-finger pattern unclear",
+      "Fingers curved or crossing instead of straight",
+      "Blurred tips or partial cropping of fingers"
+    ],
+    "below_40": [
+      "Shape not resembling a trident formation",
+      "One or more of the three key fingers hidden",
+      "Severe lighting problems or cluttered background"
+    ]
+  }
+]
